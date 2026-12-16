@@ -1,5 +1,7 @@
 # Jhonata Rodrigues — Build da Vida Real
 
+[Ver portfólio](https://jhonatarodrigues.com/) · [Jogar Quase em Produção](https://jhonatarodrigues.com/jogo/)
+
 Portfólio single-page em português e inglês. React, TypeScript e Vite, com retrato e fontes locais. Sem backend, autenticação, banco de dados ou credenciais.
 
 O código do portfólio está na raiz. O código de **Quase em Produção** fica em [`jogo/`](jogo/README.md). Cada projeto tem seu próprio `package.json`.
