@@ -1,6 +1,8 @@
 # Jhonata Rodrigues — Build da Vida Real
 
-Portfólio single-page em pt-BR. React, TypeScript e Vite, com retrato e fontes locais. Sem backend, autenticação, banco de dados ou credenciais.
+Portfólio single-page em português e inglês. React, TypeScript e Vite, com retrato e fontes locais. Sem backend, autenticação, banco de dados ou credenciais.
+
+O código do portfólio está na raiz. O código de **Quase em Produção** fica em [`jogo/`](jogo/README.md). Cada projeto tem seu próprio `package.json`.
 
 ## Preview de desenvolvimento
 
@@ -25,7 +27,7 @@ Sirva **o conteúdo de dist** na raiz pública do domínio usando o servidor est
 npm run preview
 ```
 
-Não há publicação de produção configurada ou executada. Nenhuma credencial de Hostinger é necessária para gerar a saída.
+Para o jogo, execute `bun run build:game` dentro de `jogo/` e sirva o conteúdo de `jogo/dist/client/` na URL `/jogo/`. As duas builds podem ser geradas localmente sem credenciais da Hostinger.
 
 ## Verificações
 
