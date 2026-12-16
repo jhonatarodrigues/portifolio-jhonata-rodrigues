@@ -30,7 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Portfolio architecture
-- Keep the TanStack Start bootstrap for the Lovable preview; the single-page portfolio is shared in `src/components/portfolio.tsx` so the VPS export renders the same content.
-- `npm run build` uses a separate Vite static build and prerenders the shared portfolio to `dist/index.html`; no server runtime is required on the VPS.
-- Keep the portrait and fonts in the static export, avoiding Lovable CDN paths because the export must work independently on Hostinger.
+- Keep the TanStack Start bootstrap for the Lovable preview; the single-page portfolio is shared in `src/components/portfolio.tsx` so the static export renders the same content.
+- `npm run build` uses a separate Vite static build and prerenders the shared portfolio to `dist/index.html` for static serving.
+- Keep the portrait and fonts in the static export, using local assets so the export is self-contained.
 - The build simulation uses only local timers, announces state changes, and immediately completes for reduced-motion users; never imply a real build or server connection.

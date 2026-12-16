@@ -13,21 +13,21 @@ npm run dev
 
 A estrutura TanStack Start é mantida para o preview obrigatório do Lovable. A página compartilhada fica em `src/components/portfolio.tsx`.
 
-## Saída estática para VPS Hostinger
+## Build estática
 
 ```sh
 npm run build
 ```
 
-O comando gera `dist/index.html`, `dist/assets/`, `dist/fonts/`, `dist/images/` e favicon. O HTML já contém o conteúdo completo: não há tela de loading nem espera pelo JavaScript para mostrar a apresentação. React hidrata apenas as interações. A renderização do HTML ocorre durante a compilação; nenhum processo Node ou TanStack Start precisa rodar na VPS.
+O comando gera `dist/index.html`, `dist/assets/`, `dist/fonts/`, `dist/images/` e favicon. O HTML já contém o conteúdo completo: não há tela de loading nem espera pelo JavaScript para mostrar a apresentação. React hidrata apenas as interações. A renderização do HTML ocorre durante a compilação; a saída pode ser servida diretamente como arquivos estáticos.
 
-Sirva **o conteúdo de dist** na raiz pública do domínio usando o servidor estático da VPS. Não envie `src`, `node_modules` ou o projeto inteiro para a pasta pública. Os caminhos de imagens, fontes e navegação são relativos à raiz do domínio. Para conferir localmente a exportação:
+Sirva **o conteúdo de dist** na raiz pública do site. Não envie `src`, `node_modules` ou o projeto inteiro para a pasta pública. Os caminhos de imagens, fontes e navegação são relativos à raiz do domínio. Para conferir localmente a exportação:
 
 ```sh
 npm run preview
 ```
 
-Para o jogo, execute `bun run build:game` dentro de `jogo/` e sirva o conteúdo de `jogo/dist/client/` na URL `/jogo/`. As duas builds podem ser geradas localmente sem credenciais da Hostinger.
+Para o jogo, execute `bun run build:game` dentro de `jogo/` e sirva o conteúdo de `jogo/dist/client/` na URL `/jogo/`.
 
 ## Verificações
 
